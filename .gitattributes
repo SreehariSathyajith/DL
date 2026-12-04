@@ -11,3 +11,4 @@ checkpoint_submission/T03_C2_smoke_log.txt export-ignore
 checkpoint_submission/results/T03_C2_runlog.csv export-ignore
 checkpoint_submission/smoke/ export-ignore
 checkpoint_submission/smoke_precommit/ export-ignore
+T03_C2_forecast.csv text eol=lf
